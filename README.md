@@ -47,6 +47,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.18.88 | [`v1.18.88`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/tree/v1.18.88) | [`7c29b55`](https://github.com/lukaszraczylo/semver-generator/commit/7c29b5526b67ef870b2be19216958ac8d6b61146) | [`HARDENING.md`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/blob/v1.18.88/HARDENING.md) |
 | v1.18.90 | [`v1.18.90`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/tree/v1.18.90) | [`d17d922`](https://github.com/lukaszraczylo/semver-generator/commit/d17d922e1593bce5cddfa8c951fb068fb6cab91e) | [`HARDENING.md`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/blob/v1.18.90/HARDENING.md) |
 | v1.18.94 | [`v1.18.94`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/tree/v1.18.94) | [`8e06e8b`](https://github.com/lukaszraczylo/semver-generator/commit/8e06e8b19ae34b80fd3fafeddf3d5f2abdf6671d) | [`HARDENING.md`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/blob/v1.18.94/HARDENING.md) |
+| v1.18.98 | [`v1.18.98`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/tree/v1.18.98) | [`5ce6ec2`](https://github.com/lukaszraczylo/semver-generator/commit/5ce6ec279ce98b00a07abdde569fc7ca8cdd8526) | [`HARDENING.md`](https://github.com/chainguard-actions/lukaszraczylo-semver-generator/blob/v1.18.98/HARDENING.md) |
 
 ## Privacy
 
